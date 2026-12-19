@@ -4,7 +4,7 @@
 </p>
 
 <!-- INTRO -->
-<h1 align="center">Hi 👋, Imma MNtuli</h1>
+<h1 align="center">Hi 👋,I'M Malusi Ntuli</h1>
 <h3 align="center">Backend Developer</h3>
 <p align="center">
   <strong>Building reliable backend systems with clean architecture and scalable solutions.</strong>
@@ -80,9 +80,3 @@
 </p>
 
 <br>
-
-<!-- ACTIVITY GRAPH -->
-<h3 align="center">📈 Activity Graph</h3>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MNtuli&theme=github-compact&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&hide_border=true" width="100%" alt="MNtuli Contribution Graph">
-</p>
